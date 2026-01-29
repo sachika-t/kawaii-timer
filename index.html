@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>かわいい勉強タイマー</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="timer-box">
+    <h1>💗 勉強タイマー 💗</h1>
+     <div class="info">
+  <p>📅 今日の勉強時間：<span id="todayTime">00:00:00</span></p>
+  <p>🏆 累計勉強時間：<span id="totalTime">00:00:00</span></p>
+</div>
+<!-- <div class="history">
+  <h2>📊 勉強履歴</h2>
+  <ul id="historyList"></ul>
+</div> -->
+
+    <div id="time">00:00:00</div>
+    <button class="start" id="startBtn">スタート</button>
+    <button class="stop" id="stopBtn">ストップ</button>
+    <button class="reset" id="resetBtn">リセット</button>
+    <!-- <button onclick="resetToday()">今日だけリセット</button> -->
+
+    <button class="history-btn" id="historyBtn">履歴を見る</button>
+
+  </div>
+  
+
+  <div id="historyModal" class="modal">
+  <div class="modal-content">
+    <h2>📊 勉強履歴</h2>
+    <ul id="historyList"></ul>
+    <button id="closeBtn">閉じる</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
